@@ -1,0 +1,17 @@
+adaption>=0.16.0
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+pypdf>=4.2.0
+huggingface_hub>=0.25.0
+kaggle>=1.6.17
+six>=1.16.0
+bitsandbytes>=0.45.0
+datasets>=2.20.0
+transformers>=4.45.0
+peft>=0.13.0
+safetensors>=0.4.5
+accelerate>=0.34.0
+torch>=2.3.0
+pytest>=8.3.0
+requests>=2.32.0
+matplotlib>=3.9.0

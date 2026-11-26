@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+*.env
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Large downloaded artifacts & checkpoints (publish to HF/Kaggle, don't bloat git)
+artifacts/
+checkpoints/
+.cache/
+.hf_cache/
+*.tgz
+*.tar.gz
+*.safetensors
+*.bin
+*.pt
+
+# Data scratch / raw large downloads (keep manifest & frozen eval small/tracked as appropriate)
+data/interim/
+data/processed/*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
